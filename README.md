@@ -33,7 +33,7 @@ This project focuses on implementing Laravel's MVC architecture, database relati
 | CSS3 | Web page styling |
 | Blade | Laravel templating engine |
 
-## System Architecture
+## 🏗️ System Architecture
 
 The application follows the Model-View-Controller (MVC) architecture provided by Laravel.
 
