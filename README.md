@@ -172,6 +172,6 @@ To run this project locally, follow these steps:
 ---
 
 <p align="center">
-  <strong>Photo Gallery — Organize and Manage Your Collections.</strong>
+  <strong>Organize and Manage Your Collections.</strong>
 </p>
 
